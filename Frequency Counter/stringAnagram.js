@@ -1,3 +1,5 @@
+// given two strings find if str2 is anagaram of str 1
+
 const str1 = "vinit";
 const str2 = "tiniv"
 

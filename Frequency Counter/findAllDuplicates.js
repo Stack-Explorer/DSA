@@ -1,3 +1,7 @@
+// Given an array find duplicates in array and return elements in array
+// [1,2,3,4,5,1] - [1]
+// [1,2,3,4,5] - []      (No duplicates found)
+
 const arr = [1, 2, 3, 4, 1, 1]
 
 function findAllDuplicates(arr) {

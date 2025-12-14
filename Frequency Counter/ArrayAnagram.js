@@ -1,3 +1,7 @@
+// Write a function same(arr1, arr2) that takes in two arrays.
+// The function should return true if every value in arr1 has its corresponding value squared in arr2, and the frequency of values must match.
+// Otherwise, return false.
+
 const arr1 = [1, 2, 3, 2, 5];
 const arr2 = [1, 4, 9, 4, 25];
 
@@ -23,11 +27,3 @@ function same(arr1, arr2) {
 }
 
 same(arr1, arr2)
-
-/*
-for (const val of arr1) {
-    console.log(val);
-    console.log(freqCounter[val]);
-    freqCounter[val] = freqCounter[val];
-    console.log(freqCounter);
-}*/

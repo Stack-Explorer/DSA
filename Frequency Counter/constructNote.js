@@ -1,5 +1,10 @@
+// Given two string string1 and string2 write function that string1 as message can be built from string2 
+// constructNote('abc','dcba') - true
+// constructNote('aa','abcd') - false
+// note - frequency matters
+
 const string1 = "abc";
-const string2 = "abcd";
+const string2 = "dcba";
 
 function constructNote(string1, string2) {
     const freqCounter1 = {};

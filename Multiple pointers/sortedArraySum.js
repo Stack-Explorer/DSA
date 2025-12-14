@@ -1,3 +1,6 @@
+// Given an sorted array find elements whose sum is zero 
+// [-3,-2,-1,0,1,2,3]  -  [-3,3]
+
 const sortedArr = [-3,-2,-1,0,1,2,3]
 
 function sumZero(arr) {

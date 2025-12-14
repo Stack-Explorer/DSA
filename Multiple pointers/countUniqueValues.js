@@ -1,3 +1,6 @@
+// Given in an array just count unique values in an array 
+// countUniqueValues([1,2,2,3]) - 3
+
 const arr = [1, 2, 2, 3]
 
 function countUniqueValues(arr) {

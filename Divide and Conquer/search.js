@@ -1,3 +1,5 @@
+// Given in and array find the index of element - Time Complexity of O(log n)
+
 const arr = [1, 2, 3, 4]
 
 function search(arr, num) {

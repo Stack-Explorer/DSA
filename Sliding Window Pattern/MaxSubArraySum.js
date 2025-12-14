@@ -1,4 +1,6 @@
-const arr = [1,2,3,4,5,6]
+// Given an array and n find greatest sum possible with n numbers from aray
+
+const arr = [200,500,300,100]
 
 function maxSubArraySum(arr, num) {
 
@@ -14,9 +16,10 @@ function maxSubArraySum(arr, num) {
 
     for (let i = num; i < arr.length; i++) {
         tempSum = tempSum - arr[i - num] + arr[i];
+        console.log(tempSum);
         maxSum = Math.max(tempSum, maxSum);
     }
     return maxSum;
 }
 
-console.log(maxSubArraySum(arr,3));
+console.log(maxSubArraySum(arr,2));
