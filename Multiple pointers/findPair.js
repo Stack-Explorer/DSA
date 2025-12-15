@@ -20,6 +20,7 @@ function findPair(arr, n) {
   // check for val + n or val - n in the set
   for (let val of arr) {
     if (setVals.has(val + n) || setVals.has(val - n)) {
+      console.log(val);
       return true;
     }
   }
@@ -28,21 +29,21 @@ function findPair(arr, n) {
 }
  
 // O(1) space + O(n log n) time
-function findPair(arr, num) {
-  arr.sort((a, b) => a - b);
-  let i = 0;
-  let j = 1;
-  while (i < arr.length && j < arr.length) {
-    if (i !== j && Math.abs(arr[j] - arr[i]) === Math.abs(num)) {
-      return true
-    } else if (arr[j] - arr[i] < num) {
-      j++
-    } else {
-      i++
-    }
-  }
-  return false;
-}
+// function findPair(arr, num) {
+//   arr.sort((a, b) => a - b);
+//   let i = 0;
+//   let j = 1;
+//   while (i < arr.length && j < arr.length) {
+//     if (i !== j && Math.abs(arr[j] - arr[i]) === Math.abs(num)) {
+//       return true
+//     } else if (arr[j] - arr[i] < num) {
+//       j++
+//     } else {
+//       i++
+//     }
+//   }
+//   return false;
+// }
 
 const arr = [1,2,3,4,5];
-findPair(arr,3)
+console.log(findPair(arr,3)); 
